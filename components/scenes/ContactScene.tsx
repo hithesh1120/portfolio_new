@@ -158,12 +158,7 @@ export default function ContactScene() {
             <div style={{ fontFamily: 'var(--font-mono)', fontSize: '11px', color: 'var(--text-3)' }}>
               © {new Date().getFullYear()} Arava Hithesh Prem · All rights reserved
             </div>
-            <div style={{ fontFamily: 'var(--font-mono)', fontSize: '11px', color: 'var(--text-3)' }}>
-              Visually inspired by{' '}
-              <a href="https://tbhx.net/en/" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--rose)' }}>To Be Hero X</a>
-              {' & '}
-              Spider-Man: Across the Spider-Verse
-            </div>
+
             <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
               <span style={{
                 width: '8px', height: '8px', borderRadius: '50%',

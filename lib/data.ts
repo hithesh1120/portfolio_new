@@ -141,7 +141,7 @@ export const experience = [
     role: "Web Developer Intern",
     company: "LST RGInnotech Pvt. Ltd.",
     type: "Internship",
-    period: "Dec 2025 – Present",
+    period: "Dec 2025 – Apr 2026",
     location: "Remote",
     color: "#00d4ff",
     highlights: [
@@ -158,7 +158,7 @@ export const experience = [
     role: "Freelance Software Engineer",
     company: "Scaler.ai",
     type: "Freelance",
-    period: "2024 – Present",
+    period: "Dec 2025 – Present",
     location: "Remote",
     color: "#6366f1",
     highlights: [
@@ -172,7 +172,7 @@ export const experience = [
     role: "Virtual Intern",
     company: "Infosys Springboard",
     type: "Internship",
-    period: "Jan 2024 – Mar 2024",
+    period: "Jan 2026 – Mar 2026",
     location: "Remote",
     color: "#007CC3",
     highlights: [
@@ -363,7 +363,7 @@ export const technicalHobbies = [
 
 export const personalHobbies = {
   anime: [
-    { name: "To Be Hero X", emoji: "⚡", note: "Current fav — the visual style is literally why this portfolio looks like this" },
+    { name: "To Be Hero X", emoji: "⚡", note: "Current fav" },
     { name: "General Anime Fan", emoji: "🎌", note: "Always watching something new" },
   ],
   gaming: [
@@ -372,7 +372,7 @@ export const personalHobbies = {
     { name: "Warframe", emoji: "🌌", color: "#00D4FF" },
     { name: "Wuthering Waves", emoji: "🌊", color: "#7FDBFF" },
     { name: "MOBA Legends", emoji: "🏆", color: "#FF6B6B" },
-    { name: "Shadow Fight", emoji: "🥷", color: "#8B0000" },
+    { name: "Shadow Fight", emoji: "🥷", color: "#f43f5e" },
   ],
   reading: { name: "Novel Reader", emoji: "📚", note: "Fan of immersive fiction — stories that build entire worlds" },
 };

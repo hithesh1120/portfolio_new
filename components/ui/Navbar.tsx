@@ -92,21 +92,12 @@ export default function Navbar() {
                     fontFamily: 'var(--font-mono)', fontSize: '11px',
                     color: isActive ? 'var(--cyan)' : 'var(--text-2)',
                     background: isActive ? 'rgba(34, 211, 238, 0.08)' : 'transparent',
+                    boxShadow: isActive ? '0 0 15px rgba(34, 211, 238, 0.15)' : 'none',
                     border: 'none', cursor: 'none', transition: 'all 0.2s',
                     position: 'relative'
                   }}
                 >
                   {link.label}
-                  {isActive && (
-                    <motion.div 
-                      layoutId="nav-glow"
-                      style={{ 
-                        position: 'absolute', inset: 0, borderRadius: '6px',
-                        boxShadow: '0 0 15px rgba(34, 211, 238, 0.15)',
-                        pointerEvents: 'none'
-                      }}
-                    />
-                  )}
                 </button>
               );
             })}

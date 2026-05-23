@@ -113,61 +113,7 @@ export default function HobbiesScene() {
             transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
             style={{ display: 'flex', flexDirection: 'column', gap: '1.5rem' }}
           >
-            {/* Anime — Inspired By card */}
-            <div>
-              <div className="label" style={{ color: 'var(--rose)', marginBottom: '1rem', display: 'block' }}>
-                🎌 INSPIRED BY
-              </div>
-              <div
-                className="glass"
-                style={{
-                  padding: '1.5rem', borderRadius: '14px',
-                  background: 'linear-gradient(135deg, rgba(244,63,94,0.09), rgba(99,102,241,0.06))',
-                  border: '1px solid rgba(244,63,94,0.22)',
-                  position: 'relative', overflow: 'hidden',
-                }}
-              >
-                {/* Decorative dot grid */}
-                <div style={{
-                  position: 'absolute', inset: 0,
-                  backgroundImage: 'radial-gradient(circle, rgba(244,63,94,0.07) 1px, transparent 1px)',
-                  backgroundSize: '16px 16px', pointerEvents: 'none',
-                }} />
-                <div style={{ position: 'relative', zIndex: 1 }}>
-                  <div style={{ display: 'flex', alignItems: 'center', gap: '12px', marginBottom: '10px' }}>
-                    <span style={{ fontSize: '2rem' }}>⚡</span>
-                    <div>
-                      <div style={{
-                        fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: '16px', color: 'var(--text-1)',
-                      }}>
-                        To Be Hero X
-                      </div>
-                      <div style={{ fontFamily: 'var(--font-mono)', fontSize: '10px', color: 'var(--rose)', letterSpacing: '0.05em' }}>
-                        CURRENT OBSESSION
-                      </div>
-                    </div>
-                  </div>
-                  <p style={{ fontSize: '13px', lineHeight: 1.75, color: 'var(--text-2)' }}>
-                    The electric energy, dramatic composition, and cinematic scene-building of TBHX directly inspired 
-                    the design language of this portfolio. When great art hits, it bleeds into everything.
-                  </p>
-                  <a
-                    href="https://tbhx.net/en/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    style={{
-                      display: 'inline-block', marginTop: '10px',
-                      fontFamily: 'var(--font-mono)', fontSize: '10px',
-                      color: 'var(--rose)', letterSpacing: '0.08em',
-                      padding: '5px 12px', borderRadius: '4px',
-                      background: 'rgba(244,63,94,0.1)', border: '1px solid rgba(244,63,94,0.3)',
-                    }}
-                  >
-                    tbhx.net ↗
-                  </a>
-                </div>
-              </div>
-            </div>
+
 
             {/* Gaming */}
             <div>
@@ -231,23 +177,7 @@ export default function HobbiesScene() {
               </div>
             </div>
 
-            {/* Spider-Verse note */}
-            <div
-              className="glass"
-              style={{
-                padding: '1.25rem', borderRadius: '12px',
-                background: 'linear-gradient(135deg, rgba(99,102,241,0.08), rgba(34,211,238,0.05))',
-                border: '1px solid rgba(99,102,241,0.18)',
-              }}
-            >
-              <div style={{ fontFamily: 'var(--font-mono)', fontSize: '10px', color: 'var(--indigo)', marginBottom: '6px', letterSpacing: '0.1em' }}>
-                🕷 DESIGN INSPIRATION
-              </div>
-              <div style={{ fontSize: '12px', color: 'var(--text-3)', lineHeight: 1.7 }}>
-                Spider-Man: Across the Spider-Verse — for the layered depth, comic-panel energy, and 
-                the idea that every frame should tell a story.
-              </div>
-            </div>
+
           </motion.div>
         </div>
       </div>

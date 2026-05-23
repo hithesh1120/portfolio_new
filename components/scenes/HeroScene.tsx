@@ -238,7 +238,7 @@ export default function HeroScene() {
               {[
                 { val: '8.03', label: 'CGPA' },
                 { val: '4+', label: 'Certs' },
-                { val: 'Live', label: 'Intern' },
+                { val: '2', label: 'Internships' },
                 { val: '2026', label: 'Grad' },
               ].map(s => (
                 <div key={s.label} style={{

@@ -87,7 +87,7 @@ export default function AboutScene() {
             { end: 8.03, suffix: '/10', label: 'CGPA', dec: 2, color: 'var(--cyan)' },
             { end: 4, suffix: '+', label: 'CERTIFICATIONS', dec: 0, color: 'var(--indigo)' },
             { end: 2026, suffix: '', label: 'GRADUATING', dec: 0, color: 'var(--rose)' },
-            { end: 1, suffix: '', label: 'ACTIVE INTERNSHIP', dec: 0, color: 'var(--amber)' },
+            { end: 2, suffix: '', label: 'COMPLETED INTERNSHIPS', dec: 0, color: 'var(--amber)' },
           ].map(s => (
             <motion.div
               key={s.label}
@@ -178,10 +178,10 @@ export default function AboutScene() {
                 detail: 'CGPA: 8.03 / 10',
               },
               {
-                accent: 'var(--indigo)', label: 'CURRENT ROLE',
-                title: 'RGInnotech Pvt. Ltd.',
+                accent: 'var(--indigo)', label: 'INTERNSHIP',
+                title: 'LST RGInnotech Pvt. Ltd.',
                 sub: 'Web Developer Intern',
-                detail: 'Dec 2025 – Present · Remote',
+                detail: 'Dec 2025 – Apr 2026 · Remote',
               },
               {
                 accent: 'var(--amber)', label: 'ACHIEVEMENT',

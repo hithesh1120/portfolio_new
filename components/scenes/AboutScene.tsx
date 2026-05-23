@@ -1,6 +1,6 @@
 'use client';
 import { useEffect, useRef } from 'react';
-import { motion, useInView } from 'framer-motion';
+import { motion, useInView, Variants } from 'framer-motion';
 
 function Counter({ end, suffix = '', decimals = 0 }: { end: number; suffix?: string; decimals?: number }) {
   const ref = useRef<HTMLSpanElement>(null);
@@ -23,11 +23,11 @@ function Counter({ end, suffix = '', decimals = 0 }: { end: number; suffix?: str
   return <span ref={ref}>0{suffix}</span>;
 }
 
-const container = {
+const container: Variants = {
   hidden: {},
   show: { transition: { staggerChildren: 0.12, delayChildren: 0.1 } },
 };
-const item = {
+const item: Variants = {
   hidden: { opacity: 0, y: 40 },
   show: { opacity: 1, y: 0, transition: { duration: 0.7, ease: [0.16, 1, 0.3, 1] } },
 };
@@ -117,7 +117,7 @@ export default function AboutScene() {
               color: 'var(--cyan)',
               label: 'THE DEVELOPER',
               title: 'Building in Production',
-              body: 'B.Tech CSE student at VIT-AP (CGPA 8.03) currently shipping real-world full-stack applications at RGInnotech. React frontends, FastAPI backends, PostgreSQL databases, Docker containers — not just learning, actively building.',
+              body: 'B.Tech CSE student at VIT-AP (CGPA 8.03) who shipped real-world full-stack applications during remote internships at LST RGInnotech and Infosys Springboard. React frontends, FastAPI backends, PostgreSQL databases, Docker containers — not just learning, actively building.',
             },
             {
               color: 'var(--indigo)',

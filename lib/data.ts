@@ -18,7 +18,7 @@ export const personal = {
   linkedin: "https://www.linkedin.com/in/arava-hithesh-prem-08648b327",
   credly: "https://www.credly.com/users/arava-hithesh-prem",
   resumeUrl: "https://drive.google.com/file/d/1bWk6cOEYlGsD0QuhpSvmBcFI-QYxSjZv/view?usp=sharing",
-  bio: "B.Tech CSE student at VIT-AP (2022–2026) building real-world full-stack applications. Currently interning at RGInnotech — shipping React frontends, FastAPI backends, PostgreSQL schemas, and Docker containers. AWS and MongoDB certified. Qualified TCS CodeVita Round 2.",
+  bio: "B.Tech CSE student at VIT-AP (2022–2026) building real-world full-stack applications. Completed 2 remote internships at LST RGInnotech and Infosys Springboard — shipping React frontends, FastAPI backends, PostgreSQL schemas, and Docker containers. AWS and MongoDB certified. Qualified TCS CodeVita Round 2.",
   stats: [
     { value: "8.03", label: "CGPA", suffix: "/10" },
     { value: "4", label: "Certifications", suffix: "+" },

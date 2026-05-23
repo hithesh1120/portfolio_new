@@ -118,7 +118,6 @@ export default function HeroScene() {
               {roles[roleIdx]}
             </motion.div>
 
-            {/* Bio */}
             <motion.p
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
@@ -128,7 +127,7 @@ export default function HeroScene() {
                 maxWidth: '520px', marginBottom: '2.5rem',
               }}
             >
-              B.Tech CSE at VIT-AP. Interning at RGInnotech — shipping React, FastAPI &amp; Docker in production.
+              B.Tech CSE at VIT-AP. Completed 2 remote internships at LST RGInnotech and Infosys Springboard — shipping React, FastAPI &amp; Docker in production.
               AWS &amp; MongoDB certified. TCS CodeVita Round 2 qualifier.
             </motion.p>
 
